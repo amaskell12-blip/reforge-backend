@@ -1,0 +1,22 @@
+{
+  "name": "reforge-backend",
+  "version": "1.0.0",
+  "description": "Reforge AI Coach Backend - Express proxy for OpenAI GPT-4o-mini",
+  "main": "server/index.ts",
+  "scripts": {
+    "start": "tsx server/index.ts",
+    "dev": "tsx watch server/index.ts"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "cors": "^2.8.5",
+    "tsx": "^4.20.6"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.5",
+    "@types/cors": "^2.8.19"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
